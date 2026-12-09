@@ -84,11 +84,11 @@ export default function Header() {
             ))}
 
             <a
-  href="#pricing"
-  className="hidden rounded-[10px] bg-[#5E17EB] px-5 py-3 text-[14px] font-semibold !text-white transition hover:bg-[#4B10C5] focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-[#FF7A1F] lg:inline-flex"
->
-  Get a quote
-</a>
+             href="#pricing"
+             className="hidden rounded-[10px] bg-[#5E17EB] px-5 py-3 text-[14px] font-semibold !text-white transition hover:bg-[#4B10C5] focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-[#FF7A1F] lg:inline-flex"
+                >
+              Get a quote
+            </a>
           </div>
         </nav>
       )}
